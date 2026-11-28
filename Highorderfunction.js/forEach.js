@@ -60,3 +60,20 @@ console.log("Has score 95 or more:", hasHighScore);
 // every example
 let allAbove70 = marks.every((mark) => mark > 70);
 console.log("All marks above 70:", allAbove70);
+
+// custom higher-order function example
+const applyToEveryNumber = (numbers, operation) => {
+    return numbers.map(operation);
+};
+
+let evenOrOdd = applyToEveryNumber(number, (num) => num % 2 === 0 ? "even" : "odd");
+console.log("Even or odd:", evenOrOdd);
+
+// function that returns another function
+const createMultiplier = (factor) => {
+    return (num) => num * factor;
+};
+
+const triple = createMultiplier(3);
+let tripledNumbers = number.map(triple);
+console.log("Tripled numbers:", tripledNumbers);
