@@ -77,3 +77,27 @@ const createMultiplier = (factor) => {
 const triple = createMultiplier(3);
 let tripledNumbers = number.map(triple);
 console.log("Tripled numbers:", tripledNumbers);
+
+// higher-order functions example
+const scores = [78, 98, 87, 86, 92, 95];
+
+// forEach
+scores.forEach((score) => {
+    console.log("Score:", score);
+});
+
+// map
+const doubledScores = scores.map((score) => score * 2);
+console.log("Doubled scores:", doubledScores);
+
+// filter
+const highScores = scores.filter((score) => score > 90);
+console.log("Scores above 90:", highScores);
+
+// reduce
+const totalScore = scores.reduce((total, score) => total + score, 0);
+console.log("Total score:", totalScore);
+
+// find
+const firstHighScore = scores.find((score) => score > 90);
+console.log("First score above 90:", firstHighScore);
