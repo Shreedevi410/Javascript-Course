@@ -101,3 +101,19 @@ console.log("Total score:", totalScore);
 // find
 const firstHighScore = scores.find((score) => score > 90);
 console.log("First score above 90:", firstHighScore);
+
+// some: check whether at least one element matches
+const hasPerfectScore = scores.some((score) => score === 100);
+console.log("Has a perfect score:", hasPerfectScore);
+
+// every: check whether all elements match
+const allPassed = scores.every((score) => score >= 35);
+console.log("Everyone passed:", allPassed);
+
+// sort: arrange a copy of the array in ascending order
+const sortedScores = [...scores].sort((a, b) => a - b);
+console.log("Sorted scores:", sortedScores);
+
+// includes: check whether a value exists
+const includes98 = scores.includes(98);
+console.log("Includes 98:", includes98);
