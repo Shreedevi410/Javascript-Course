@@ -60,3 +60,13 @@ const calculateTotal = (taxRate = 0.18, ...prices) => {
 };
 
 console.log(calculateTotal(0.10, 500, 300, 200));
+
+//callback function example
+const processNumbers = (numbers, operation) => {
+    return numbers.map(operation);
+};
+
+const numbers = [1, 2, 3, 4];
+const squaredNumbers = processNumbers(numbers, (number) => number ** 2);
+
+console.log(squaredNumbers);
