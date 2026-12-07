@@ -117,3 +117,52 @@ console.log("Sorted scores:", sortedScores);
 // includes: check whether a value exists
 const includes98 = scores.includes(98);
 console.log("Includes 98:", includes98);
+
+// JavaScript classes
+class Person {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    introduce() {
+        return `Hi, my name is ${this.name} and I am ${this.age} years old.`;
+    }
+
+    get details() {
+        return `${this.name} (${this.age})`;
+    }
+
+    set newAge(age) {
+        if (age > 0) {
+            this.age = age;
+        }
+    }
+
+    static describe() {
+        return "Person is a blueprint for creating people.";
+    }
+}
+
+class Student extends Person {
+    constructor(name, age, course) {
+        super(name, age);
+        this.course = course;
+    }
+
+    introduce() {
+        return `${super.introduce()} I study ${this.course}.`;
+    }
+}
+
+const person = new Person("Rahul", 21);
+console.log(person.introduce());
+console.log(person.details);
+
+person.newAge = 22;
+console.log("Updated age:", person.age);
+console.log(Person.describe());
+
+const student = new Student("Anita", 20, "JavaScript");
+console.log(student.introduce());
+console.log(student.details);
