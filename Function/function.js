@@ -46,3 +46,17 @@ function countVowels(str) {
 }
 
 countVowels("ApnaCollege"); 
+
+//one more function example
+const calculateTotal = (taxRate = 0.18, ...prices) => {
+    const subtotal = prices.reduce((total, price) => total + price, 0);
+    const tax = subtotal * taxRate;
+
+    return {
+        subtotal,
+        tax,
+        total: subtotal + tax
+    };
+};
+
+console.log(calculateTotal(0.10, 500, 300, 200));
